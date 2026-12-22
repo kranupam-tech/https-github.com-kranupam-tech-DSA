@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/kranupam-tech/https-github.com-kranupam-tech-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0224-basic-calculator](https://github.com/kranupam-tech/https-github.com-kranupam-tech-DSA/tree/master/0224-basic-calculator) |
+| [1768-merge-strings-alternately](https://github.com/kranupam-tech/https-github.com-kranupam-tech-DSA/tree/master/1768-merge-strings-alternately) |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/kranupam-tech/https-github.com-kranupam-tech-DSA/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
 ## Counting
 |  |
@@ -156,4 +157,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/kranupam-tech/https-github.com-kranupam-tech-DSA/tree/master/0852-peak-index-in-a-mountain-array) |
+## Two Pointers
+|  |
+| ------- |
+| [1768-merge-strings-alternately](https://github.com/kranupam-tech/https-github.com-kranupam-tech-DSA/tree/master/1768-merge-strings-alternately) |
 <!---LeetCode Topics End-->
