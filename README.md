@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2544-alternating-digit-sum](https://github.com/kranupam-tech/https-github.com-kranupam-tech-DSA/tree/master/2544-alternating-digit-sum) |
 | [3536-maximum-product-of-two-digits](https://github.com/kranupam-tech/https-github.com-kranupam-tech-DSA/tree/master/3536-maximum-product-of-two-digits) |
 | [3875-construct-uniform-parity-array-i](https://github.com/kranupam-tech/https-github.com-kranupam-tech-DSA/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/kranupam-tech/https-github.com-kranupam-tech-DSA/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0258-add-digits](https://github.com/kranupam-tech/https-github.com-kranupam-tech-DSA/tree/master/0258-add-digits) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/kranupam-tech/https-github.com-kranupam-tech-DSA/tree/master/2180-count-integers-with-even-digit-sum) |
+| [3894-traffic-signal-color](https://github.com/kranupam-tech/https-github.com-kranupam-tech-DSA/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
@@ -130,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0224-basic-calculator](https://github.com/kranupam-tech/https-github.com-kranupam-tech-DSA/tree/master/0224-basic-calculator) |
 | [1768-merge-strings-alternately](https://github.com/kranupam-tech/https-github.com-kranupam-tech-DSA/tree/master/1768-merge-strings-alternately) |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/kranupam-tech/https-github.com-kranupam-tech-DSA/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
+| [3894-traffic-signal-color](https://github.com/kranupam-tech/https-github.com-kranupam-tech-DSA/tree/master/3894-traffic-signal-color) |
 ## Counting
 |  |
 | ------- |
