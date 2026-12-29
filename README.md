@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/kranupam-tech/https-github.com-kranupam-tech-DSA/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/kranupam-tech/https-github.com-kranupam-tech-DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0219-contains-duplicate-ii](https://github.com/kranupam-tech/https-github.com-kranupam-tech-DSA/tree/master/0219-contains-duplicate-ii) |
+| [0228-summary-ranges](https://github.com/kranupam-tech/https-github.com-kranupam-tech-DSA/tree/master/0228-summary-ranges) |
 | [0268-missing-number](https://github.com/kranupam-tech/https-github.com-kranupam-tech-DSA/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/kranupam-tech/https-github.com-kranupam-tech-DSA/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/kranupam-tech/https-github.com-kranupam-tech-DSA/tree/master/0852-peak-index-in-a-mountain-array) |
